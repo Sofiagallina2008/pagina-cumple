@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tota la web💋</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Portada -->
+  <header>
+    <h1>🎂 ¡Feliz cumple TOTAAA! 🎂</h1>
+    <button onclick="lanzarConfetti()">¡Tocá para celebrar!</button>
+
+    <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="./destacados.html">DTI destacados</a></li>
+      <li><a href="./universe.html">Us in another universe</a></li>
+    </ul>
+  </nav>
+
+  </header>
+
+  <!-- Galería -->
+  <section class="gallery">
+    <img src="./WhatsApp Image 2025-10-16 at 23.02.16.jpeg" alt="Recuerdo 1">
+    <img src="./WhatsApp Image 2025-10-16 at 23.01.49.jpeg" alt="Recuerdo 2">
+    <img src="./chunifoto.jpg" alt="Recuerdo 3">
+  </section>
+
+  <!-- Carta interactiva -->
+  <section class="carta">
+    <h2>💌 Una carta para vos</h2>
+    <p id="textoCarta" style="display:none;">
+     Seguramente recibas esto con un toque de retraso porque no es tu cumple posta, pero fingíamos demencia q es nuestro don.
+No sé si alguna vez te lo dije tan en serio como hoy, pero gracias, gracias por aparecer cuando más necesitaba a alguien que me entendiera sin hablar, por ser tan buena amiga sin pedírtelo, por quedarte y distraerme cuando me siento mal, por enseñarme a maquillarme🙏🙏, por dejarme a entrar a ese palacio (tu casa), gracias por absolutamente TODO
+
+Cuando te conocí me pareciste una mina super buena, educada, graciosa, y de más pero jamás se me hubiese ocurrido que ibas a terminar siendo mi mejor amiga, y de lo mucho que me ayudaste sin darte cuenta en muchísimas cosas, es realmente un mimo al alma tener a alguien que se parezcan y compartan en común demasiadas cosas, poder confiarle todo sin tener dudas y chismear de 30 cosas distintas porque somos de colegios distintos.
+
+Tenés esa forma única de hacer que lo triste pese menos, que lo aburrido sea divertido, saber que si te llamo llorando, voy a cortar riéndome y sonriendo es de las cosas más valiosas que llevo conmigo. Sos esa persona que conoce todo mi lore, desde mi época otaku hasta que colaboré con un travestí, y me quiere igual.
+
+Me hiciste descubrir lo que significa una amistad de verdad(te lo repito siempre y te lo voy a seguir repitiendo post-mortem): esa que no depende de verse todos los días, pero que se siente presente siempre, literalmente el cumple de martina lo describe perfectamente, 4 MESES SIN HABLAR Y HABLÁBAMOS COMO SI FUÉSEMOS HERMANAS, momentazo.
+
+Por eso te adoro tanto, te amo en cada charla random, en cada risa hasta llorar, en cada silencio que no incomoda, en cada animal print que veo mientras escucho un “GLAMUUUURRRR💅💅”. Uno aveces se siente abrumado, solo, y triste, y lo único que busca es estar acompañado, escuchado o lo que sea; sabe siempre que yo voy a estar para todo y absolutamente todo, en lo que necesites podes contar conmigo hasta si estoy en una guerra, en el culo del mundo o haciendo cualquier cosa.
+Me siento muy afortunada de que seas un parte tan grande e importante de mi vida, porque si hay algo que tengo claro, es que no puedo imaginar una sin vos en ella, ya que le faltaría esa chispa que me completa.
+
+Sos mi amiga, pero más que eso: sos mi lugar seguro, mi hermana de otra madre (aprovecho para decir que amo a candela y es mi segunda madre). Gracias por ser la persona con la que siempre puedo volver a ser yo.
+
+Con amor del más puro (y un poco de drama y comedia porque soy yo💔),
+💌 soso
+    </p>
+    <button onclick="mostrarCarta()">Abrir carta</button>
+  </section>
+
+  <!-- Música -->
+<section id="song">
+  <h2>🎵 TU canción</h2>
+  <iframe 
+    style="border-radius:12px"
+    src="https://open.spotify.com/embed/track/7E1dQbOk1qcx9gEPUMBKsk?utm_source=generator"
+    width="100%" 
+    height="152" 
+    frameborder="0" 
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+    loading="lazy">
+  </iframe>
+</section>
+
+
+  <!-- Cuenta regresiva -->
+  <section>
+    <h2>⏳ Tu proximo cumple es en:</h2>
+    <div class="countdown" id="cuenta"></div>
+  </section>
+
+  <!-- Mensajes -->
+  <section id="mensajes">
+    <h2>📬 Mensajes</h2>
+    <ul id="listaMensajes">
+      <li>¡Feliz cumple hermosa! 🎉</li>
+    </ul>
+    <input type="text" id="nuevoMensaje" placeholder="Escribí un mensaje...">
+    <button onclick="agregarMensaje()">Enviar</button>
+  </section>
+
+  <!-- Quiz NUEVOOOO -->
+<section class="quiz">
+  <h3>🌸 Mini quiz: ¿Qué tanto conoces a tota?</h3>
+
+  <!-- Pregunta 1 -->
+  <div class="pregunta">
+    <p>¿Cuál es su color favorito?</p>
+    <button onclick="respuesta(this, true)">Rosa</button>
+    <button onclick="respuesta(this, false)">Amarillo</button>
+    <button onclick="respuesta(this, false)">Marron</button>
+    <p class="resultado"></p>
+  </div>
+
+  <!-- Pregunta 2 -->
+  <div class="pregunta">
+    <p>¿Cuál es su postre/torta fav?</p>
+    <button onclick="respuesta(this, false)">Marquisse</button>
+    <button onclick="respuesta(this, false)">Rogel</button>
+    <button onclick="respuesta(this, true)">Todas las anteriores</button>
+    <p class="resultado"></p>
+  </div>
+
+  <!-- Pregunta 3 -->
+  <div class="pregunta">
+    <p>¿Cual es su mas grande obsesion?</p>
+    <button onclick="respuesta(this, false)">Meriendas</button>
+    <button onclick="respuesta(this, true)">Juguito clight</button>
+    <button onclick="respuesta(this, false)">Gimnasio</button>
+    <p class="resultado"></p>
+  </div>
+
+  <!-- Pregunta 4 -->
+  <div class="pregunta">
+    <p>¿Qué es lo q mas le gusta de viajar?</p>
+    <button onclick="respuesta(this, false)">Conocer contsrucciones historicas</button>
+    <button onclick="respuesta(this, false)">Sacar fotos aesthetics</button>
+    <button onclick="respuesta(this, true)">Sephora</button>
+    <p class="resultado"></p>
+  </div>
+</section>
+
+
+  <!-- Sorpresa -->
+  <section class="sorpresa">
+    <h2>🎁 Sorpresa</h2>
+    <button onclick="mostrarSorpresa()">Descubrir</button>
+    <div id="sorpresaTexto" style="display:none;">
+      ✨ Sos única, nunca cambies. ¡SIEMPRE VAS A SER MI GIRLIEPOP FAV! 🌞💕
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Hecho con 💖 para totax – sofita
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function mostrarCarta() {
+      document.getElementById('textoCarta').style.display = 'block';
+    }
+
+    function agregarMensaje() {
+      const input = document.getElementById('nuevoMensaje');
+      const lista = document.getElementById('listaMensajes');
+      if (input.value.trim() !== "") {
+        const li = document.createElement('li');
+        li.textContent = input.value;
+        lista.appendChild(li);
+        input.value = "";
+      }
+    }
+
+    function respuesta(btn, correcta) {
+  const resultado = btn.parentElement.querySelector('.resultado');
+  if (correcta) {
+    resultado.textContent = "¡ESPECTACULAaaAR!💖";
+    resultado.style.color = "#ff2e88";
+  } else {
+    resultado.textContent = "cualquiera, volve a tirar";
+    resultado.style.color = "gray";
+  }
+}
+
+
+    function mostrarSorpresa() {
+      document.getElementById('sorpresaTexto').style.display = 'block';
+      lanzarConfetti();
+    }
+
+    // Confetti (simple con emojis 🎉)
+    function lanzarConfetti() {
+      for (let i = 0; i < 30; i++) {
+        const confetti = document.createElement('div');
+        confetti.textContent = "🎉";
+        confetti.style.position = "fixed";
+        confetti.style.left = Math.random() * window.innerWidth + "px";
+        confetti.style.top = "-20px";
+        confetti.style.fontSize = "24px";
+        confetti.style.animation = "caer 3s linear";
+        document.body.appendChild(confetti);
+        setTimeout(() => confetti.remove(), 3000);
+      }
+    }
+
+    // Cuenta regresiva FECHA
+    const fechaCumple = new Date("2026-09-17T00:00:00").getTime();
+    setInterval(() => {
+      const ahora = new Date().getTime();
+      const diff = fechaCumple - ahora;
+      const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutos = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const segundos = Math.floor((diff % (1000 * 60)) / 1000);
+      document.getElementById("cuenta").textContent =
+        dias + "d " + horas + "h " + minutos + "m " + segundos + "s";
+    }, 1000);
+  </script>
+</body>
+</html>
